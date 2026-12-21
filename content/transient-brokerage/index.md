@@ -3,6 +3,8 @@ title: Brokers Who Do Not Bridge
 subtitle: When Assessment, Not Access, Shapes Broker Advantage
 type: page
 layout: transient-brokerage
+_build:
+  list: never
 show_date: false
 show_breadcrumb: false
 description: A social theory and computational model of how corporate intermediaries turn repeated matching work into informational advantage and durable market power. When assessment, not access, underlies brokers' advantage, they can be highly central while doing little to no bridging work.

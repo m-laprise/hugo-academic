@@ -64,8 +64,8 @@ I am an economic sociologist and a legal scholar. I hold a postdoctoral appointm
 
 My research at the intersection of *AI*, *law*, and *social science* explores how the **distribution of information and computing power** shapes economic intermediation, collective learning, and institutional decision-making. I ask how intermediaries acquire informational advantages through their work, how informational advantages change relationship patterns and sustain power, and how rules and practices governing information and computation affect collective outcomes. I combine *computational modeling*, *comparative-historical research*, and *legal analysis* to investigate these processes.
 
-In my most recent projects, I turn to the dynamics, social impact, and regulation of **multi-agent AI systems**, as well as their use for social simulation. I also study how legal institutions should adapt to the growing scale and speed of activity enabled by AI. [Explore the current research projects.](#research)
+In my most recent work, I turn to the dynamics, social impact, and regulation of **multi-agent AI systems**, as well as their use for social simulation. I also study how legal institutions should adapt to the growing scale and speed of activity enabled by AI. [Explore the current research projects.](#research)
 
 I also work on the **responsible use of AI** for institutional decision-making, social science research, and teaching.
 
-Prior to my doctoral training, I practiced as a **commercial trial lawyer** in Montreal (Canada) and my award-winning **LL.M. thesis** became a [peer-reviewed article](https://www.erudit.org/fr/revues/mlj/2022-v67-n3-mlj07900/1098445ar/) cited repeatedly by the Quebec Court of Appeal.
+Prior to my doctoral training, I practiced as a **commercial trial lawyer** in Montreal, Canada. My award-winning **LL.M. thesis** became a [peer-reviewed article](https://www.erudit.org/fr/revues/mlj/2022-v67-n3-mlj07900/1098445ar/) cited repeatedly by the Quebec Court of Appeal.

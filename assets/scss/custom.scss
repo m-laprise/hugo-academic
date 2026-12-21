@@ -251,7 +251,8 @@
 }
 
 /* Transient Brokerage: a web-native adaptation of the paper's FPO slides. */
-.tb-page {
+.tb-page,
+.tb-abm {
   --tb-ink: #24343c;
   --tb-muted: #5b686e;
   --tb-blue: #2f5668;
@@ -618,6 +619,32 @@
   background: var(--tb-paper);
 }
 
+.abstract-content .tb-abm {
+  margin-inline: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+@media (min-width: 768px) {
+  .abstract-content .tb-abm {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 38%);
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+.tb-abm-network,
+.tb-abm-records {
+  transition: opacity 0.55s;
+}
+
+.tb-abm.is-resetting .tb-abm-network,
+.tb-abm.is-resetting .tb-abm-records {
+  opacity: 0;
+}
+
 .tb-abm svg {
   display: block;
   width: 100%;
@@ -676,30 +703,55 @@
   stroke: var(--tb-blue);
 }
 
-.tb-abm-nodes text,
-.tb-abm-label,
-.tb-abm-axis-title {
-  fill: var(--tb-muted);
-  font-size: 15px;
-}
-
 .tb-abm-nodes text {
-  font-size: 15px;
+  fill: var(--tb-muted);
+  font-size: 17px;
 }
 
 .tb-abm-base {
-  stroke: rgba(47, 86, 104, 0.25);
+  stroke: var(--tb-line);
   stroke-width: 2;
 }
 
+.tb-abm figcaption {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+  color: var(--tb-muted);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.tb-abm-axis-title {
+  color: var(--tb-ink);
+  font-weight: 600;
+}
+
+.tb-abm-totals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  color: var(--tb-ink);
+  font-weight: 600;
+}
+
+.tb-abm-totals small {
+  display: block;
+  color: var(--tb-muted);
+  font-size: 0.85em;
+  font-weight: 400;
+}
+
 .tb-abm-count {
-  fill: var(--tb-muted);
-  font-size: 26px;
+  display: block;
+  color: var(--tb-blue);
+  font-size: 1.45rem;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
 .tb-abm-count--broker {
-  fill: var(--tb-rust-deep);
+  color: var(--tb-rust-deep);
 }
 
 .tb-abm-tick--broker {
@@ -710,18 +762,17 @@
   fill: var(--tb-blue);
 }
 
-.tb-abm figcaption {
-  margin: 0.45rem 0 0.7rem;
-  color: var(--tb-muted);
-  font-size: 0.9rem;
-  line-height: 1.45;
-  text-align: center;
+.tb-abm-key {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.8rem;
+  margin: 0.85rem 0 0.7rem;
 }
 
 .tb-abm-legend {
   display: inline-flex;
   align-items: center;
-  margin-right: 0.8rem;
 }
 
 .tb-abm-legend::before {
@@ -744,6 +795,7 @@
 }
 
 .tb-abm-controls button {
+  min-height: 36px;
   padding: 0.35rem 0.8rem;
   border: 1px solid var(--tb-line);
   border-radius: 0.3rem;
@@ -863,7 +915,8 @@
   text-decoration: underline;
 }
 
-.dark .tb-page {
+.dark .tb-page,
+.dark .tb-abm {
   --tb-ink: #f0f3f4;
   --tb-muted: rgba(255, 255, 255, 0.72);
   --tb-blue: #b6d0dc;
@@ -1022,6 +1075,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .tb-abm-network,
+  .tb-abm-records,
   .tb-abm-client,
   .tb-abm-edge-flash {
     transition: none;

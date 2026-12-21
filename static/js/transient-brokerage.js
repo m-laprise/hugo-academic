@@ -30,7 +30,6 @@
   }
 
   document.querySelectorAll("[data-tb-abm]").forEach(function (root) {
-    var svg = root.querySelector("svg");
     var edges = root.querySelector("[data-abm-edges]");
     var nodes = root.querySelector("[data-abm-nodes]");
     var brokerBar = root.querySelector("[data-abm-broker-bar]");
@@ -251,11 +250,10 @@
     function restart() {
       running = false;
       window.clearTimeout(timer);
-      svg.style.transition = "opacity .55s";
-      svg.style.opacity = "0";
+      root.classList.add("is-resetting");
       window.setTimeout(function () {
         reset();
-        svg.style.opacity = "1";
+        root.classList.remove("is-resetting");
         play();
       }, 580);
     }

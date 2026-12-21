@@ -1,5 +1,7 @@
-Unlike conventional agent-based models, whose agents typically have simple internal states and follow hand-coded interaction rules, these agents have rich learned representations and learn how to communicate. Communication occurs through cross-attention, allowing information exchange to depend on context rather than fixed averaging rules.
+Financial traders tracking price signals, scientific teams pooling measurements, and organizations aggregating expertise across units all face the challenge of constructing a shared account of reality from distributed evidence.
 
-As an initial test bed, agents observe different subsets of a low-rank matrix and learn to reconstruct its missing structure collectively. This task provides a known ground truth and explicit performance criteria, making it possible to trace how architecture, training, network structure, and the distribution of evidence shape individual and collective learning.
+I model this problem using networks of neural-network agents whose representations and communication patterns are learned, expressive, and adaptive. As a realistic and controllable model for the ground-truth data, I use low-rank matrices. Each agent observes a different subset of the entries in a matrix and must learn to reconstruct it collectively with the others.
 
-The framework provides a controlled bridge between multi-agent AI and social-scientific research on collective computation, allowing emergent dynamics to be studied in networks of agents capable of learning complex tasks.
+Because I control what the agents observe and how they learn, I can examine what tradeoffs arise between individual and collective performance, whether agents specialize, how interdependence emerges, and how unequal access to evidence and computing capacity shapes group behavior.
+
+One planned application examines how *information-forcing regulation* affects collective intelligence. By varying what agents must disclose and to whom, I can compare public disclosure, disclosure to identified parties, and arrangements in which actors retain distinct, local knowledge.
