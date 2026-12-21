@@ -16,7 +16,7 @@ sections:
     content:
       title: Current Research Projects
       text: |-
-        ### AI for Social Simulation: Collective Computation in Multi-Agent Networks {#collective-computation-in-multi-agent-networks}
+        ### Emergent Dynamics in Networks of AI Agents: A Controlled Paradigm for Social Simulation {#collective-computation-in-multi-agent-networks}
 
         {{< current-project-illustration "collective" >}}
 
@@ -41,11 +41,9 @@ sections:
   - block: markdown
     id: outputs
     content:
-      title: Selected Research Outputs
+      title: Research Output
       text: |-
-        ### Dissertation Research
-
-        My dissertation examined the transformation of **financial markets** and **economic actors** after the **digital turn**, with a focus on the consequences of **outsourcing relational work**: evaluation to corporate brokers, social prediction to AI systems and their developers, and contract enforcement to debt collectors.
+        ### Working Papers
 
         #### Brokers Who Do Not Bridge: When Assessment, Not Access, Shapes Broker Advantage
 
@@ -75,19 +73,19 @@ sections:
 
         **Status:** Manuscript available on demand.
 
-        ### Other Research
+        ### Publications
 
         #### The New Private Equity
 
-        With Charlie Eaton, Albina Gibadullina, and Adam Goldstein (equal co-authors), I examine how private equity operates as a **corporate raider, Main Street invader, monopoly builder, and shadow owner** across the U.S. economy.
+        With Charlie Eaton, Albina Gibadullina, and Adam Goldstein (equal co-authors), we examined how private equity operated as a **corporate raider, Main Street invader, monopoly builder, and shadow owner** across the U.S. economy.
 
         {{< abstract "publication-private-equity-owns-america.md" >}}
 
-        **Published:** [Roosevelt Institute white paper (October 22, 2026)](https://rooseveltinstitute.org/publications/the-new-private-equity/); under review at *Socio-Economic Review*.
+        **Published:** [Roosevelt Institute white paper (October 22, 2026)](https://rooseveltinstitute.org/publications/the-new-private-equity/); R&R at *Socio-Economic Review*.
 
         #### Economic Policies During Times of Crisis
 
-        With Andreas Wiedemann (equal co-author), I examined how **welfare and credit regimes** shaped economic policy responses to the COVID-19 crisis.
+        With Andreas Wiedemann (equal co-author), we examined how **welfare and credit regimes** shaped economic policy responses to the COVID-19 crisis.
 
         {{< abstract "publication-welfare-credit-regimes.md" >}}
 
@@ -106,10 +104,10 @@ sections:
     content:
       title: Teaching
       text: |-
-        In the fall 2026, I will teach **quantitative and computational research methods** workshops to incoming graduate students, including mathematical foundations for social science research and the rigorous and ethical use of agentic AI for research and learning.
+        In fall 2026, I developed and taught a workshop for Princeton graduate students on the mathematical foundations of regression methods and the use of agentic AI for research and learning (the AI agents slides are available [here](https://m-laprise.github.io/ai-agents/)).
 
-        As a preceptor for the graduate course **Advanced Social Statistics** at Princeton University, I led tutorial sessions for students, held office hours, and supported them with a semester-long replication project and weekly problem sets. I also served as a **guest lecturer** in *Law, Institutions, and Public Policy* and in *Comparative Constitutional Law*, and I acted as preceptor for a variety of undergraduate courses.
+        As a preceptor for the graduate course Advanced Social Statistics at Princeton University, I led tutorial sessions for students, held office hours, and supported them with a semester-long replication project and weekly problem sets. I also served as a guest lecturer in *Law, Institutions, and Public Policy* and in *Comparative Constitutional Law*, and I acted as preceptor for a variety of undergraduate courses.
 
-        I am prepared to teach classes about *quantitative and computational methods* at the graduate and undergraduate levels, *organizational behavior*, *economic sociology*, *business law*, *law and technology*, *law and society*, and *AI and society*.
+        I am prepared to teach classes about *AI and society*, *economic sociology*, *analytical sociology*, *law and technology*, *law and society*, and *social theory*.
 
 ---

@@ -5,9 +5,6 @@ title: Marie-Lou Laprise
 # Is this the primary user of the site?
 superuser: true
 
-# Role/position/tagline
-role: Social scientist studying AI, markets, and institutions
-
 # Organizations/Affiliations to show in About widget
 organizations:
 - name: Postgraduate Research Associate, Princeton University
@@ -21,7 +18,6 @@ interests:
 - Collective intelligence in multi-agent networks
 - Information asymmetries in markets and institutions
 - Law and policy for generative and agentic AI
-- Social impacts of the use of machine learning in financial markets
 
 # Education to show in About widget
 education:
@@ -64,16 +60,12 @@ email: ""
 highlight_name: true
 ---
 
-I am a social scientist and lawyer studying **collective intelligence** and the **social impact of AI** through the lens of *quantitative modeling* and *legal analysis*. I hold a postdoctoral appointment at **Princeton University**, where I recently completed a Ph.D. in Sociology and a graduate certificate in Statistics and Machine Learning.
+I am an economic sociologist and a legal scholar. I hold a postdoctoral appointment at **Princeton University**, where I recently completed a Ph.D. in Sociology and a graduate certificate in Statistics and Machine Learning.
 
-My research at the intersection of *AI*, *law*, and *social science* explores what I believe to be one of the key questions of our time, with profound implications for how we live:
+My research at the intersection of *AI*, *law*, and *social science* explores how the **distribution of information and computing power** shapes economic intermediation, collective learning, and institutional decision-making. I ask how intermediaries acquire informational advantages through their work, how informational advantages change relationship patterns and sustain power, and how rules and practices governing information and computation affect collective outcomes. I combine *computational modeling*, *comparative-historical research*, and *legal analysis* to investigate these processes.
 
-- What **social dynamics** will emerge from the private use of massive amounts of linked **digital data** and the large-scale deployment of **predictive, generative, and agentic AI systems**, in a world where **access** to data and computational capacity is increasingly **unequal**?
-    - How will this new information and communication regime reshape *social inequality*, *decision-making processes*, and the *structure of markets*?
-    - How should *legal institutions* adapt to these *emergent dynamics*?
+In my most recent projects, I turn to the dynamics, social impact, and regulation of **multi-agent AI systems**, as well as their use for social simulation. I also study how legal institutions should adapt to the growing scale and speed of activity enabled by AI. [Explore the current research projects.](#research)
 
-My postdoctoral projects approach this problem from two complementary directions: by *modeling collective computation* under unequal access to information, and by developing a framework for *legal adaptation* to AI-driven changes in the *scale* of social activity. [Explore the current research projects](#research).
+I also work on the **responsible use of AI** for institutional decision-making, social science research, and teaching.
 
-In my work, I combine the study of **emergent behaviors** arising in networks of **LLM agents** and in more traditional **agent-based models** with the analysis of **legal material** and **empirical data** from real markets. I also work on the **responsible use of AI** for decision-making, social science research, and teaching.
-
-Prior to my doctoral training, I practiced as a **commercial trial lawyer** in Montreal (Canada), where I handled high-stakes litigation involving shareholder rights, complex tax planning, and trademark infringement. My [**LL.M. thesis**](https://dx.doi.org/10.2139/ssrn.3812636) received the 2022 annual thesis prize of the [Quebec Association of Law Professors](https://apdq.openum.ca/prix/recipiendaires-des-prix-de-theses-et-de-memoires/). Part of the thesis became an [article](https://www.erudit.org/fr/revues/mlj/2022-v67-n3-mlj07900/1098445ar/) cited repeatedly by the Quebec Court of Appeal.
+Prior to my doctoral training, I practiced as a **commercial trial lawyer** in Montreal (Canada) and my award-winning **LL.M. thesis** became a [peer-reviewed article](https://www.erudit.org/fr/revues/mlj/2022-v67-n3-mlj07900/1098445ar/) cited repeatedly by the Quebec Court of Appeal.
